@@ -1,0 +1,14 @@
+services:
+  fhir-iris-health:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: final
+    restart: always
+    command: --check-caps false --ISCAgent false
+    ports:
+      - 3972:1972
+      - 32773:52773
+      - 33773:53773
+    volumes:
+      - ./:/home/irisowner/dev

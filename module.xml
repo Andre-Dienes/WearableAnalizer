@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Export generator="Cache" version="25">
+  <Document name="bplus-fhir.ZPM">
+    <Module>
+      <Name>bplus-fhir</Name>
+      <Version>0.0.1</Version>
+      <Description>BPlus FHIR</Description>
+      <Packaging>module</Packaging>
+      <SourcesRoot>src</SourcesRoot>
+      <Resource Name="bplus.PKG"/>
+    </Module>
+  </Document>
+</Export>
